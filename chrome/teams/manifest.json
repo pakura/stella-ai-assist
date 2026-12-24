@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Stella Teams",
+  "version": "1.0.0",
+  "description": "Teams Web • ვაჟას პირადი Telegram, მონახაზები და პასუხის კონტროლი",
+  "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEAxEz+s4FjHoVPEgS24Waqw9kt9Vl2xPatKzg+aOm5hx1iCKDIf6we7c/n7HtXVlKvviaNHpfAbTunUHw8veVuo5L/SbvN6NCi9zEWpTQp1enK1uZy9tOeOqGZOTE2zuh9RLr9EXlP2XnEv61qkIBb+rcdQRn+kZHp/yGF1JIwtnQrQo9lVPdKX3Ql6JwnsMJ/JgsTgmyrNGJMqXZB3jX4DLZX3nlT/DUj79i3KpfjGWwlmfDGSdFF8ItpGH0lV0WTD0OWGTCPqf2vAltiQZni6ZQQwpNSzF8Zswk5vNtYNX5FX5A8+RaoqJ5OlPG+lg5oN+ByFa8TWinGKivYgkBndwIDAQAB",
+  "permissions": [
+    "nativeMessaging"
+  ],
+  "action": {
+    "default_title": "Stella Teams · ჩატის მოლოდინი"
+  },
+  "background": {
+    "service_worker": "bridge.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://teams.cloud.microsoft/*"
+      ],
+      "js": [
+        "watch.js"
+      ]
+    }
+  ]
+}

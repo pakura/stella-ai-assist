@@ -1,0 +1,5 @@
+# Python 3.13 on macOS. Build PJSUA2 from PJPROJECT separately.
+certifi==2026.11.20
+keyring==25.7.0
+websockets==16.0
+cryptography==51.0.1
